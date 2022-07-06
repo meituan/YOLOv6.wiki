@@ -1,1 +1,3 @@
-Welcome to the YOLOv6 wiki!
+Tutorials
+***
+training voc data
