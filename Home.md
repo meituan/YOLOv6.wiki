@@ -1,3 +1,3 @@
 **Tutorials**
 # 
-* [训练voc2007数据集](https://github.com/meituan/YOLOv6/wiki/%E4%BD%BF%E7%94%A8YOLOV6%E8%AE%AD%E7%BB%83VOC2007%E6%95%B0%E6%8D%AE%E9%9B%86)
+* [使用YOLOV6训练VOC2007数据集](https://github.com/meituan/YOLOv6/wiki/%E4%BD%BF%E7%94%A8YOLOV6%E8%AE%AD%E7%BB%83VOC2007%E6%95%B0%E6%8D%AE%E9%9B%86)
