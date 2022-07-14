@@ -89,7 +89,7 @@ if __name__ == '__main__':
 ```
 
 # 2 训练
-## 2.1 下载代码
+## 2.1 下载YOLOv6
 
 ```bash
 git clone https://github.com/meituan/YOLOv6
