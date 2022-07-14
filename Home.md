@@ -1,4 +1,4 @@
-Welcome to the YOLOv6 wiki! 👏🏻 👏🏻 👏🏻 👏🏻 👏🏻 👏🏻
+👏🏻 👏🏻 👏🏻 👏🏻 👏🏻 👏🏻 Welcome to the YOLOv6 wiki ! 
 
 [Model-Zoo(模型库)](https://github.com/meituan/YOLOv6/wiki/Model-Zoo)
 
