@@ -81,4 +81,4 @@ _***About Deployment***_
 
 `Question 2.` How to solve the problem of drop accuracy of INT8 quantization?
 
-* Models contain RepVGG will drop much accuracy with INT8 quantization. However, train the model with RepOpt will alleviate the problem. More details are [here](https://github.com/meituan/YOLOv6/tree/main/tools/partial_quantization)
+* Models contain RepVGG will drop much accuracy with INT8 quantization. However, train the model with RepOpt will alleviate the problem. More details are [here](https://github.com/meituan/YOLOv6/tree/main/tools/partial_quantization).
