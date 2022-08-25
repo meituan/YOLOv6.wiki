@@ -1,4 +1,3 @@
-# 
 _***General Questions***_
 
 `Question 1.` Is there an official team constantly working on the maintainance of YOLOv6?
