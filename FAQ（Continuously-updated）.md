@@ -71,13 +71,13 @@ _***About Testing***_
 
 `Question 1.` Is there any plan to support PyTorch Hub and integrate demos on Google Colab ?
 
-* We are still working on the above integrations. Currently, there are third party demos that you could check. Welcome to pull requests.
+* (https://colab.research.google.com/github/HouSanDuo123/test/blob/main/yolov6.ipynb)
 
 _***About Deployment***_
 
 `Question 1.` What frameworks are currently supported for inference and deployment?
 
-* Please check on the tutorials on ONNS, TensorRT and OpenCV, you can use one of the mentioned frameworks to deploy your model. In addition, you can convert models from ONNX to the framwork you'd like to use.
+* Please check on the tutorials on ONNX, TensorRT and OpenCV, you can use one of the mentioned frameworks to deploy your model. In addition, you can convert models from ONNX to the framework you'd like to use.
 
 `Question 2.` How to solve the problem of drop accuracy of INT8 quantization?
 
