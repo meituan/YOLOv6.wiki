@@ -63,9 +63,9 @@ python -m torch.distributed.launch --nproc_per_node 8 tools/train.py --batch 256
 ```
 `Question 3.` What's the training time of YOLOv6 under different configurations?
 
-* YOLOv6n with 4 V100, batch size 128, epoch 400 takes about two days to train
+* YOLOv6n with 4 A100, batch size 128, epoch 300 takes about one day to train
 
-* YOLOv6s with 8 V100, batch size 256, epoch 400 takes about two days to train
+* YOLOv6s with 8 A100, batch size 256, epoch 300 takes about one day to train
 
 _***About Testing***_
 
