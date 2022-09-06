@@ -8,11 +8,7 @@ _***General Questions***_
 
 * There will be an official Technical Report of YOLOv6 coming soon. 
 
-`Question 3.` Is there any YOLOv6 large models in plan?
-
-*  Yes, we are working on YOLOv6 large models and will publish in due course.
-
-`Question 4.` How to utilize /deployment YOLOv6?
+`Question 3.` How to utilize /deployment YOLOv6?
 
 * Official Tutorials:
 
@@ -21,6 +17,8 @@ _***General Questions***_
 * * [Test speed](https://github.com/meituan/YOLOv6/blob/main/docs/Test_speed.md)
 
 * * [Tutorial of RepOpt for YOLOv6](https://github.com/meituan/YOLOv6/blob/main/docs/tutorial_repopt.md)
+
+* * [Tutorial of QAT for YOLOv6](https://github.com/meituan/YOLOv6/blob/main/tools/qat/README.md)
 
 * * [tutorial_voc.ipynb](https://github.com/meituan/YOLOv6/blob/main/docs/tutorial_voc.ipynb)
 
@@ -61,6 +59,7 @@ _***About Training***_
 ```shell
 python -m torch.distributed.launch --nproc_per_node 8 tools/train.py --batch 256 --conf configs/yolov6s.py --data data/coco.yaml --device 0,1,2,3,4,5,6,7
 ```
+(2022/09/06 update) Now you can refer to the training commands from README.md #Reproduce our results on COCO (this part).
 `Question 3.` What's the training time of YOLOv6 under different configurations?
 
 * YOLOv6n with 4 A100, batch size 128, epoch 300 takes about one day to train
