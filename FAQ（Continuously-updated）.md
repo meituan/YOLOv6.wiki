@@ -59,7 +59,8 @@ _***About Training***_
 ```shell
 python -m torch.distributed.launch --nproc_per_node 8 tools/train.py --batch 256 --conf configs/yolov6s.py --data data/coco.yaml --device 0,1,2,3,4,5,6,7
 ```
-(2022/09/06 update) Now you can refer to the training commands from README.md #Reproduce our results on COCO (this part).
+(2022/09/06 update!!) Now you can refer to the training commands from README.md #Reproduce our results on COCO (this part).
+
 `Question 3.` What's the training time of YOLOv6 under different configurations?
 
 * YOLOv6n with 4 A100, batch size 128, epoch 300 takes about one day to train
