@@ -4,3 +4,4 @@
 
 [FAQ](https://github.com/meituan/YOLOv6/wiki/FAQ%EF%BC%88Continuously-updated%EF%BC%89)
 
+Welcome to join our wechat group to discuss.
